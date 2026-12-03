@@ -4,7 +4,9 @@
   "description": "Reproducible computational linguistics pipeline, audited 300 DPI diplomatic transcriptions of Luis Jerónimo de Oré's Rituale seu Manuale Peruanum (1607, BNP), Leipzig Interlinear Glossed Text (IGT) corpus, 334-root lexicon, and persistent KV-Caching grammar engine for Puquina (ISO 639-3: puq).",
   "creators": [
     {
-      "name": "Contreras, Maria"
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
     }
   ],
   "keywords": [
@@ -26,7 +28,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/mcontrerasmalpar-pixel/puquina-nlp-legacy",
+      "identifier": "https://github.com/Disentangle-Lab/puquina-nlp-legacy",
       "relation": "isSupplementTo",
       "scheme": "url"
     }

@@ -4,12 +4,14 @@ title: "Puquina NLP Legacy: Open Parallel, Diplomatic 1607, and Interlinear Glos
 version: "0.1.0"
 date-released: "2026-12-02"
 license: "CC-BY-SA-4.0"
-repository-code: "https://github.com/mcontrerasmalpar-pixel/puquina-nlp-legacy"
+repository-code: "https://github.com/Disentangle-Lab/puquina-nlp-legacy"
 url: "https://huggingface.co/datasets/makitty/puquina-nlp-legacy"
 authors:
   - family-names: "Contreras"
     given-names: "Maria"
     alias: "makitty"
+    affiliation: "Disentangle Lab"
+    orcid: "https://orcid.org/0009-0003-0749-4971"
 keywords:
   - puquina
   - andean-languages
