@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or dataset, please cite it using the metadata below."
 title: "Puquina NLP Legacy: Open Parallel, Diplomatic 1607, and Interlinear Glossed Text Resources with Persistent KV-Caching for Puquina (ISO 639-3: puq)"
-version: "0.1.0"
+version: "0.1.1"
+doi: "10.5281/zenodo.24769368"
 date-released: "2026-12-02"
 license: "CC-BY-SA-4.0"
 repository-code: "https://github.com/Disentangle-Lab/puquina-nlp-legacy"

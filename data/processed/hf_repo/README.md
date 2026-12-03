@@ -47,6 +47,9 @@ configs:
 
 # Puquina NLP Legacy (`makitty/puquina-nlp-legacy`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24769368.svg)](https://doi.org/10.5281/zenodo.24769368)
+[![GitHub](https://img.shields.io/badge/GitHub-Disentangle--Lab%2Fpuquina--nlp--legacy-black)](https://github.com/Disentangle-Lab/puquina-nlp-legacy)
+
 Open, reproducible computational linguistics resources for **Puquina** (ISO 639-3: `puq`), an extinct, extremely low-resource Andean language documented primarily in Fray Luis Jerónimo de Oré's *Rituale seu Manuale Peruanum* (Naples, 1607).
 
 ## Dataset Configurations

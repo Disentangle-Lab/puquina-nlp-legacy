@@ -1,5 +1,6 @@
 # Puquina NLP Legacy (`puq`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24769368.svg)](https://doi.org/10.5281/zenodo.24769368)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-makitty%2Fpuquina--nlp--legacy-yellow)](https://huggingface.co/datasets/makitty/puquina-nlp-legacy)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
