@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Local secrets / environment variables
+.env
+.env.local
+
+# Raw copyrighted PDFs (keep README and seed JSON)
+data/raw/*.pdf
+data/raw/**/*.pdf
+
+# Generated interim/processed artifacts
+data/interim/*.jsonl
+data/interim/*.json
+data/processed/*.parquet
+data/processed/*.jsonl

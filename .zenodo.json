@@ -1,0 +1,34 @@
+{
+  "title": "Puquina NLP Legacy: Open Diplomatic 1607, IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (ISO 639-3: puq)",
+  "upload_type": "dataset",
+  "description": "Reproducible computational linguistics pipeline, audited 300 DPI diplomatic transcriptions of Luis Jerónimo de Oré's Rituale seu Manuale Peruanum (1607, BNP), Leipzig Interlinear Glossed Text (IGT) corpus, 334-root lexicon, and persistent KV-Caching grammar engine for Puquina (ISO 639-3: puq).",
+  "creators": [
+    {
+      "name": "Contreras, Maria"
+    }
+  ],
+  "keywords": [
+    "Puquina",
+    "Andean languages",
+    "Computational linguistics",
+    "Low-resource NLP",
+    "Interlinear Glossed Text",
+    "Historical linguistics",
+    "KV Caching",
+    "Hugging Face Datasets"
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/makitty/puquina-nlp-legacy",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mcontrerasmalpar-pixel/puquina-nlp-legacy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

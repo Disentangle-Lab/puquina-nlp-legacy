@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "ORE1607-P3-p120-b01",
+    "clause": "cta Yglefia faffinſti cunapi vnanchata ? R. Taque Chriſtianona- cana tantaſſinapahua . Acandcana collana capaca apupa Ieſu Chriſtohua : hſpana lantipaſca aca pachana, ſancto Padre",
+    "latency_s": 31.8,
+    "usage": {
+      "input_tokens": 159,
+      "output_tokens": 900,
+      "cache_creation_input_tokens": 26178,
+      "cache_read_input_tokens": 0
+    },
+    "analysis": "# Puquina IGT Analysis: Ore 1607 Church Catechism Fragment\n\n## Preliminary Philological Reconstruction\n\nThe diplomatic text presents several characteristic Ore 1607 orthographic challenges: `ſ`→/s/, long-s ligatures, colonial Spanish abbreviations (`cta` for `sancta`?), and the split-line marker `na-` indicating line continuation. I work through each segment conservatively, flagging uncertain analyses.\n\n---\n\n## Segmentation into Clauses\n\nThe passage contains at minimum **three distinct clausal units**, which I analyze separately before presenting the unified block:\n\n**Q-clause:** `cta Yglefia faffinſti cunapi vnanchata ?`\n**R-clause A:** `Taque Chriſtianona-cana tantaſſinapahua`\n**R-clause B:** `Acandcana collana capaca apupa Ieſu Chriſtohua : hſpana lantipaſca aca pachana, ſancto Padre`\n\n---\n\n## Normalization Decisions (Pre-IGT)\n\n| Diplomatic | Normalized | Reasoning |\n|---|---|---|\n| `cta` | `sancta` | Abbreviation expansion; Spanish loanword before `Yglesia`; cf. EMLEN2023-EX-092 `spiritu sancto` |\n| `Yglefia` | `iglesia` | Standard Ore 1607 long-s; Spanish loanword throughout corpus |\n| `faffinſti` | `sasisinti` | `ſ`→s, `ſt`→st; reading as `sasi-s-inti` (fast-INF-?); **highly uncertain** — see Note 3 |\n| `cunapi` | `kuna-pi` | `kuna` (PL marker, attested ORE1607-PN-001) + `-pi` (2SG.SBJ marker, Table 12.11) |\n| `vnanchata` | `unancha-ta` | Root `unancha-` 'to sign, mark' (attested lexicon) + `-ta` (IMP, cf. EMLEN2023-EX-029) |\n| `Taque` | `ta-ke` | Particle `ta`? + `-ke` (1SG.SBJ, Table 12.11); OR Spanish loanword `taqui`; **uncertain** — see Note 4 |\n| `Chriſtianona-cana` | `christiano-na-kana` | Spanish loanword `christiano` + `-na` (LOC, attested lexicon) + `kana` (?); see Note 5 |\n| `tantaſſinapahua` | `tanta-si-na-pa-wa` | `tanta` 'bread' (attested) OR `tanta-` as verb 'to gather/assemble'? + `-si`(REFL?) + `-na`(LOC/INF?) + `-pa`(?) + `-wa`(BEN, cf. EMLEN2023-EX-056) |\n| `Acandcana` | `aka-n-t-kana` | Difficult cluster; possibly `aka` (here/this?) + morpheme chain; **uncertain** |\n| `collana` | `qollana` | Attested 'superior, mighty' (lexicon; EMLEN2023-EX-037) |\n| `capaca` | `qapaq` | Attested 'mighty, royal' (lexicon; ORE1607-PN-003) |\n| `apupa` | `apu-pa` | `apu` 'lord' (attested"
+  },
+  {
+    "source_id": "ORE1607-P3-p120-b04",
+    "clause": "SAncta cruz, vnancha vichna, ſeñ aucacunach, queſpineñſu- ma, ſeñ Dios Apurey, Yquim, Chuſcum, Spiritu ſanctom me- nut. Amen.",
+    "latency_s": 15.93,
+    "usage": {
+      "input_tokens": 151,
+      "output_tokens": 900,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 26178
+    },
+    "analysis": "# Morphological Analysis: Puquina Oath/Blessing Formula\n\n## Preliminary Diplomatic Reconstruction\n\nThe diplomatic text presents several orthographic challenges typical of Oré 1607. The hyphenated line breaks (`ſu- / ma`, `me- / nut`) are scribal artifacts of page layout and must be re-joined before analysis. The passage is a blessing/exorcism formula invoking the Holy Cross.\n\n---\n\n## 4-Line Leipzig IGT\n\n```\nDIPL: SAncta cruz  vnancha  vichna   ſeñ   aucacunach  queſpineñ  ſuma\nNORM: sancta  cruz  unancha  wichna   señ   awqa-kuna-ch  qespi-n-ke-ñ  suma\nMORF: sancta  cruz  unancha  wichna   señ   awqa-kuna-ch  qespi-n-ki-ñ  suma\nGLOS: holy    cross sign     CSL      1PL   enemy-PL-ABL  be.safe-PLV-1SBJ.FUT-DECL  2SBJ.1OBJ.IMP\n\nDIPL: ſeñ  Dios  Apurey   Yquim   Chuſcum     Spiritu  ſanctom  menut\nNORM: señ  Dios  apu-re   iki-m   chu  sku-m   spiritu  sancto-m  men-ut\nMORF: señ  Dios  apu-re   iki-m   chu  sku-m   spiritu  sancto-m  men-ut\nGLOS: 1PL  God   lord-VOC.M father-COM 3.POSS son.of.man-COM Spirit holy-COM name-COM\n```\n\n**Reformatted as a continuous 4-line block:**\n\n```\nDIPL:  SAncta cruz  vnancha  vichna  ſeñ aucacunach  queſpineñ  ſuma  ſeñ Dios Apurey  Yquim  Chuſcum  Spiritu ſanctom  menut.  Amen.\n\nNORM:  sancta cruz  unancha  wichna  señ awqa-kuna-ch qespi-n-ki-ñ    suma  señ Dios apu-re  iki-m  chu sku-m  spiritu sancto-m  men-ut.  Amen.\n\nMORF:  sancta cruz  unancha  wichna  señ awqa-kuna-ch  qespi-n-ki-ñ   suma  señ Dios apu-re  iki-m  chu  sku-m  spiritu  sancto-m  men-ut.  Amen.\n\nGLOS:  holy   cross sign     CSL     1PL enemy-PL-ABL  be.safe-PLV-1SBJ.FUT-DECL  2SBJ.1OBJ.IMP  1PL God lord-VOC.M  father-COM  3.POSS son.of.man-COM  Spirit holy-COM  name-COM.  Amen.\n```\n\n---\n\n## Annotated IGT (Full Width, Morpheme-by-Morpheme)\n\n| # | DIPL token | NORM | MORF | GLOSS |\n|---|---|---|---|---|\n| 1 | `SAncta` | `sancta` | `sancta` | `holy` (Lat. loan) |\n| 2 |"
+  },
+  {
+    "source_id": "ORE1607-P3-p120-b06",
+    "clause": "SEñ yqui, hanigo pacas cunana aſcheno, po mana vpalliſuhan- ta: po capaca aſchano ſeñ guta huachunta, po hatano calla- caſo hanta, quiguri hanigopa caſna ehe",
+    "latency_s": 14.44,
+    "usage": {
+      "input_tokens": 146,
+      "output_tokens": 900,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 26178
+    },
+    "analysis": "# Puquina Morphological Analysis: Pater Noster Opening Lines\n\n## 4-Line Leipzig IGT Block\n\n```\nDIPL: SEñ yqui, hanigo pacas cunana aſcheno, po mana vpalliſuhanta: po capaca aſchano ſeñ guta huachunta, po hatano callaçaſo hanta, quiguri hanigopa caſna ehe\nNORM: señ iki, hanigo pakas kunana ascheno, po mana upallisoanta: po kapak aschano señ guta wachunta, po hatano kallakasoanta, kiguri hanigo-pa kasna ehe\nMORF: señ   iki    hanigo  pakas  kuna -na    asch -eno       po     mana   upall -i   -so     -Ø    -anta  po     kapak  ascha -no    señ  -guta  wachu -Ø    -anta   po     hata  -no    kallaka -so    ka    -Ø    -anta  kigo -ri   hanigo -pa   kasna  ehe\nGLOS: 1PL.POSS father high   world  PL   -LOC   be   -AG        2SG.POSS name   praise-NMLZ-PTCP  -3SG  -OPT   2SG.POSS royal  be    -INF  1PL  -ALL   come  -3SG  -OPT    2SG.POSS want  -INF  make    -PTCP  be    -3SG  -OPT  how  -?   high   -?    like   and\n```\n\n---\n\n## Clause-by-Clause Segmentation (Expanded Display)\n\n### Clause 1: *señ iki, hanigo pakas kuna-na asch-eno*\n\n```\nMORF:  señ      iki     hanigo  pakas   kuna  -na     asch  -eno\nGLOS:  1PL.POSS father  high    world   PL    -LOC    be    -AG\nTRAD:  'Our Father, who is in the high heavens'\n```\n\n### Clause 2: *po mana upall-i-so-Ø-anta*\n\n```\nMORF:  po        mana   upall  -i     -so    -Ø      -anta\nGLOS:  2SG.POSS  name   praise -NMLZ  -PTCP  -3SG    -OPT\nTRAD:  'may your name be praised'\n```\n\n### Clause 3: *po kapak ascha-no señ-guta wachu-Ø-anta*\n\n```\nMORF:  po        kapak   ascha  -no    señ   -guta   wachu  -Ø      -anta\nGLOS:  2SG.POSS  royal   be     -INF   1PL   -ALL    come   -3SG    -OPT\nTRAD:  'may your kingdom come to us'\n```\n\n### Clause 4: *po hata-no kallaka-so ka-Ø-anta*\n\n```\nMORF:  po        hata   -no    kallaka  -so    ka    -Ø      -anta\nGLOS:  2SG.POSS  want   -INF   make     -PTCP  be    -3SG    -OPT\nTRAD:  'may your will be done'\n```\n\n### Fragment: *kigo"
+  }
+]

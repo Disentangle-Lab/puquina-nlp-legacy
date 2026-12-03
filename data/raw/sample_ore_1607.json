@@ -1,0 +1,220 @@
+{
+  "corpus_name": "puquina-ore-1607-seed",
+  "version": "0.1.0",
+  "language_iso": "puq",
+  "records": [
+    {
+      "provenance": {
+        "source_id": "ORE1607-PN-001",
+        "work": "Rituale seu Manuale Peruanum (Luis Jerónimo de Oré, Nápoles, 1607)",
+        "edition_year": 1607,
+        "page": "p. 49",
+        "liturgical_section": "Pater Noster",
+        "textual_unit_id": "ore_1607_pater_noster",
+        "line_number": 1,
+        "philological_notes": "Opening invocation of the Pater Noster. Preserves colonial 'yqui' (phonological /iki/) and Quechua-borrowed plural suffix '-cuna' attached to Puquina 'pacas' ('world/earth').",
+        "editorial_certainty": "high"
+      },
+      "text_diplomatic": "Se ñi yqui hanigo pacas cunana ascheno",
+      "text_normalized": "se ñi iki hanigo pakas kunana ascheno",
+      "tokens": [
+        {
+          "surface_diplomatic": "Se",
+          "surface_normalized": "se",
+          "morphemes": ["se"],
+          "gloss_en": ["1PL.POSS"],
+          "gloss_es": ["1PL.POS"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "ñi",
+          "surface_normalized": "ñi",
+          "morphemes": ["ñi"],
+          "gloss_en": ["GEN"],
+          "gloss_es": ["GEN"],
+          "pos": "ADP",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "yqui",
+          "surface_normalized": "iki",
+          "morphemes": ["iki"],
+          "gloss_en": ["father"],
+          "gloss_es": ["padre"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "hanigo",
+          "surface_normalized": "hanigo",
+          "morphemes": ["hanigo"],
+          "gloss_en": ["high"],
+          "gloss_es": ["alto"],
+          "pos": "ADJ",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "pacas",
+          "surface_normalized": "pakas",
+          "morphemes": ["pakas"],
+          "gloss_en": ["world"],
+          "gloss_es": ["mundo"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "cunana",
+          "surface_normalized": "kunana",
+          "morphemes": ["kuna", "na"],
+          "gloss_en": ["PL", "LOC"],
+          "gloss_es": ["PL", "LOC"],
+          "pos": "PART",
+          "loanword_source": "qu"
+        },
+        {
+          "surface_diplomatic": "ascheno",
+          "surface_normalized": "ascheno",
+          "morphemes": ["asch", "eno"],
+          "gloss_en": ["be", "PTCP.SUBJ"],
+          "gloss_es": ["estar", "PTCP.SUJ"],
+          "pos": "VERB",
+          "loanword_source": null
+        }
+      ],
+      "translations": {
+        "es": "Padre nuestro que estas en los cielos",
+        "qu": "Yayaycu hanac pachacunapi cac",
+        "ay": "Auquisa alakh pachana cancta",
+        "en": "Our Father who art in heaven"
+      }
+    },
+    {
+      "provenance": {
+        "source_id": "ORE1607-PN-002",
+        "work": "Rituale seu Manuale Peruanum (Luis Jerónimo de Oré, Nápoles, 1607)",
+        "edition_year": 1607,
+        "page": "p. 49",
+        "liturgical_section": "Pater Noster",
+        "textual_unit_id": "ore_1607_pater_noster",
+        "line_number": 2,
+        "philological_notes": "First petition. Colonial initial 'v-' in 'vpalleno' represents vocalic /u/ (normalized 'upalleno').",
+        "editorial_certainty": "high"
+      },
+      "text_diplomatic": "po mana vpalleno",
+      "text_normalized": "po mana upalleno",
+      "tokens": [
+        {
+          "surface_diplomatic": "po",
+          "surface_normalized": "po",
+          "morphemes": ["po"],
+          "gloss_en": ["2SG.POSS"],
+          "gloss_es": ["2SG.POS"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "mana",
+          "surface_normalized": "mana",
+          "morphemes": ["mana"],
+          "gloss_en": ["name"],
+          "gloss_es": ["nombre"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "vpalleno",
+          "surface_normalized": "upalleno",
+          "morphemes": ["upall", "eno"],
+          "gloss_en": ["praise", "OPT.PASS"],
+          "gloss_es": ["alabar", "OPT.PAS"],
+          "pos": "VERB",
+          "loanword_source": null
+        }
+      ],
+      "translations": {
+        "es": "sanctificado sea el tu nombre",
+        "qu": "sutiyqui muchhasca cachun",
+        "ay": "sutima yupaychata cancpa",
+        "en": "hallowed be thy name"
+      }
+    },
+    {
+      "provenance": {
+        "source_id": "ORE1607-PN-003",
+        "work": "Rituale seu Manuale Peruanum (Luis Jerónimo de Oré, Nápoles, 1607)",
+        "edition_year": 1607,
+        "page": "p. 49",
+        "liturgical_section": "Pater Noster",
+        "textual_unit_id": "ore_1607_pater_noster",
+        "line_number": 3,
+        "philological_notes": "Second petition. Contains Quechua loanword 'capac' (/qʰapaq/ 'lord/royal') and colonial 'hu-' for /w/ in 'huachunta'.",
+        "editorial_certainty": "high"
+      },
+      "text_diplomatic": "po capac assca señi guta huachunta",
+      "text_normalized": "po kapak asska señi guta wachunta",
+      "tokens": [
+        {
+          "surface_diplomatic": "po",
+          "surface_normalized": "po",
+          "morphemes": ["po"],
+          "gloss_en": ["2SG.POSS"],
+          "gloss_es": ["2SG.POS"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "capac",
+          "surface_normalized": "kapak",
+          "morphemes": ["kapak"],
+          "gloss_en": ["royal"],
+          "gloss_es": ["real"],
+          "pos": "ADJ",
+          "loanword_source": "qu"
+        },
+        {
+          "surface_diplomatic": "assca",
+          "surface_normalized": "asska",
+          "morphemes": ["ass", "ka"],
+          "gloss_en": ["be", "NMLZ"],
+          "gloss_es": ["ser", "NMLZ"],
+          "pos": "NOUN",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "señi",
+          "surface_normalized": "señi",
+          "morphemes": ["se", "ñi"],
+          "gloss_en": ["1PL", "OBL"],
+          "gloss_es": ["1PL", "OBL"],
+          "pos": "PRON",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "guta",
+          "surface_normalized": "guta",
+          "morphemes": ["guta"],
+          "gloss_en": ["ALL"],
+          "gloss_es": ["AL"],
+          "pos": "ADP",
+          "loanword_source": null
+        },
+        {
+          "surface_diplomatic": "huachunta",
+          "surface_normalized": "wachunta",
+          "morphemes": ["wach", "unta"],
+          "gloss_en": ["come", "OPT.3SG"],
+          "gloss_es": ["venir", "OPT.3SG"],
+          "pos": "VERB",
+          "loanword_source": null
+        }
+      ],
+      "translations": {
+        "es": "venga a nos el tu reyno",
+        "qu": "capac cayniyqui ñocaycuman hamuchun",
+        "ay": "capaca cancañama nanacaru hutpa",
+        "en": "thy kingdom come unto us"
+      }
+    }
+  ]
+}
